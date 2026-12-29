@@ -17,7 +17,7 @@ AlloyLab Angular Platform 是一個企業級的 Angular 應用程式，展示了
 - **TypeScript**: 5.9.2
 - **狀態管理**: Angular Signals
 - **表單**: Typed Reactive Forms
-- **套件管理**: pnpm 9.0.0
+- **套件管理**: pnpm 11.28.5
 - **Node.js**: 20.19+
 
 ## 專案結構

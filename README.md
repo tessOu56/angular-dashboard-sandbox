@@ -3,7 +3,7 @@
 [![CI](https://github.com/tessOu56/angular-dashboard-sandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/tessOu56/angular-dashboard-sandbox/actions/workflows/ci.yml)
 [![Angular](https://img.shields.io/badge/Angular-22.2.3-red.svg)](https://angular.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0.3-blue.svg)](https://www.typescriptlang.org/)
-[![pnpm](https://img.shields.io/badge/pnpm-9.0.0-orange.svg)](https://pnpm.io/)
+[![pnpm](https://img.shields.io/badge/pnpm-11.28.5-orange.svg)](https://pnpm.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 Angular 22 **labelled sandbox** for B2B ops UI patterns: Signals, route/UI RBAC, dual-control approvals, SSE event feed, audit log. **No hosted demo.** Data is a **mock backend**. This is not a regulated or production admin console.
@@ -50,7 +50,7 @@ Local only: `pnpm start` → http://localhost:4200. Unauthenticated visits go to
 ## 📋 環境要求
 
 - **Node.js**: 22.22.3+、24.15+ 或 26（Angular 22 最低 Node 22.22.3；`package.json` `engines` 與官方相容表一致）
-- **pnpm**: 9.0.0+
+- **pnpm**: 11.28.5+
 - **瀏覽器**: 支援 ES2022 的現代瀏覽器
 
 ## 🚀 快速開始
